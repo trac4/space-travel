@@ -1,0 +1,188 @@
+.main-layout {
+  margin: 0 1.5rem;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+/* for all links */
+a {
+  text-decoration: none;
+}
+
+a:hover, p a:hover {
+  color: rgb(0, 132, 247)
+}
+
+body {
+  background-color: rgb(69, 69, 69);
+  color: aliceblue;
+}
+
+/* main layout styling */
+header {
+  margin: 40px auto;
+}
+
+header h1 {
+  font-size: 50px;
+}
+
+header h1 + p {
+  font-size: 12px;
+  margin-bottom: 1rem;
+}
+
+header nav {
+  display: flex;
+  justify-content: center;
+  gap: 25px;
+}
+
+header a {
+  color: aliceblue;
+  padding: 10px;
+  /* background-color: rgb(0, 0, 0); */
+  
+}
+
+header a.active {
+  color: rgb(0, 132, 247);
+  
+}
+
+/* homepage */
+#homepage p:first-of-type {
+    margin-bottom: 20px;
+}
+
+/* 404 page */
+#e404 {
+  height:100%;
+  display:grid;
+  place-items: center;
+}
+
+#e404 a {
+    color:rgb(0, 132, 247);
+}
+
+a{
+  color: aliceblue;
+}
+
+/* spacecard link */
+.spacecraft-card {
+  border: aliceblue solid 2px;
+  padding: 1.5rem;
+  margin-bottom: 40px;
+  display: flex;
+  flex-direction: row;
+  justify-content: space-evenly;
+  align-items: center;
+  gap: 30px
+}
+
+.spacecraft-card h2 {
+  font-size: 24px;
+}
+
+.spacecraft-card p, .spacecraft-card a{
+  display: block;
+}
+
+.spacecraft-card-title {
+  margin-right: auto;
+  
+}
+
+.spacecraft-card button {
+  width: 70px;
+  display: block;
+}
+
+.spacecraft-card:first-of-type{
+  margin-top: 20px;
+}
+
+/* Form */
+.ship-form {
+  display: flex;
+  flex-direction: column;
+  gap: 50px;
+  align-items: center;
+}
+
+form {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+form label {
+  align-self: center;
+}
+
+form input, form textarea {
+  display: block;
+  margin-bottom: 15px;
+  padding: 8px;
+  border: 3px aliceblue dotted;
+  width: 300px;
+  background-color: rgba(255, 0, 0, 0);
+  color: aliceblue;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+form textarea {
+  max-width: 300px;
+  min-width: 300px;
+
+  min-height: 200px;
+  height: 200px;
+  max-height: 200px;
+}
+
+/* specifically for the number input */
+#ship-capacity {
+  width: 60px;
+  align-self: center;
+}
+
+/* Back out of the form */
+#exit-form {
+  margin-bottom: 45px
+}
+
+#exit-form:hover {
+cursor: pointer;
+color:rgb(0, 132, 247);
+}
+
+
+/* article for each ship */
+article h2 {
+  font-size: 35px;
+  margin-bottom: 40px;
+}
+
+article p {
+  margin-bottom: 20px;
+}
+
+/* planet cards */
+
+.planet-pic {
+  width:  200px;
+  height: 200px;
+}
+.planet-card {
+  border:2px aliceblue solid;
+  height: 225px;
+  margin-bottom: 30px;
+  display: flex;
+}
+
+.planet-info {
+  height: 225px;
+  width: 200px;
+  border-right: 1px aliceblue solid
+}
