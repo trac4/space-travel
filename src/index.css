@@ -169,20 +169,66 @@ article p {
 }
 
 /* planet cards */
-
-.planet-pic {
-  width:  200px;
-  height: 200px;
-}
 .planet-card {
   border:2px aliceblue solid;
-  height: 225px;
+  height: 300px;
   margin-bottom: 30px;
   display: flex;
 }
 
+/* left side of planet card */
 .planet-info {
-  height: 225px;
+  height: 300px;
   width: 200px;
-  border-right: 1px aliceblue solid
+  border-right: 1px aliceblue solid;
+  display: flex;
+  flex-direction: column;
+  background-color: aliceblue;
+}
+
+.planet-info:hover {
+  cursor: pointer;
+}
+
+.planet-pic {
+  width:  200px;
+  height: 200px;
+  margin-bottom: auto;
+}
+/* text underneath planet pic */
+.planet-info p {
+  display: inline-block;
+  padding: 5px;
+  background-color: rgb(69,69,69);
+}
+
+/* right side of planet card */
+.ships-at-planet {
+  padding: 10px;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 30px;
+}
+
+/* minicraft card displaying the ship info inside the planet-card */
+.minicraft {
+  width:90px;
+  height: 90px;
+  padding: 10px;
+  background-color: aliceblue;
+  color: rgb(69, 69, 69);
+
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+  justify-content: center;
+  border-radius: 100%;
+}
+
+.minicraft p {
+  align-self: center;
+}
+
+.minicraft:hover {
+  cursor: pointer;
 }

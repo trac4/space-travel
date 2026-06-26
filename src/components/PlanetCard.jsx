@@ -1,5 +1,6 @@
 import React, {useEffect, useState} from 'react'
 import SpaceTravelApi from '../services/SpaceTravelApi';
+import Minicraft from './Minicraft'; //serves to show mini cards in here
 
 export default function PlanetCard({planet}) {
 const {
@@ -23,7 +24,8 @@ const {
 
     console.log(ships)
 
-    const shown = ships?.filter(ship => ship.currentLocation === id).map(ship => <p>{ship.name}</p>)
+    const shown = ships?.filter(ship => ship.currentLocation === id)
+    .map(ship => <Minicraft info = {ship} key={ship.id}/>)
   
     
 

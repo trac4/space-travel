@@ -1,9 +1,15 @@
 import React from 'react'
 
-function Minicraft({}) {
+export default function Minicraft({info}) {
+  
+  const {name, id, capacity} = info
+  
   return (
-    <div className="minicraft"></div>
+    <div className="minicraft">
+      <p>{name.toUpperCase().substring(0,7)}</p>
+      <p>Capacity:</p>
+      <p>{capacity}</p>
+    </div>
   )
 }
 
-export default Minicraft
