@@ -6,6 +6,8 @@
 /* for all links */
 a {
   text-decoration: none;
+  color: aliceblue;
+
 }
 
 a:hover, p a:hover {
@@ -65,9 +67,6 @@ header a.active {
     color:rgb(0, 132, 247);
 }
 
-a{
-  color: aliceblue;
-}
 
 /* spacecard link */
 .spacecraft-card {
@@ -90,7 +89,7 @@ a{
 }
 
 .spacecraft-card-title {
-  margin-right: auto;
+  margin-right: auto; /*As an element inside a flexbox, this will push everything to the left */
   
 }
 
@@ -109,6 +108,11 @@ a{
   flex-direction: column;
   gap: 50px;
   align-items: center;
+}
+
+.ship-form h3{
+  font-size: 22px;
+  font-weight: bolder;
 }
 
 form {
@@ -206,6 +210,7 @@ article p {
 .ships-at-planet {
   padding: 10px;
   display: flex;
+  flex-direction: column;
   flex-wrap: wrap;
   gap: 30px;
 }

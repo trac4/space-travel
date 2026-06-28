@@ -4,33 +4,28 @@ import SpaceTravelApi from '../services/SpaceTravelApi'
 import SpacecraftCard from '../components/SpacecraftCard';
 // import { useEffect, useState } from 'react'
 
-function Spacecrafts() {
+export default function Spacecrafts() {
+  const spacecrafts = useLoaderData(); //data from spacecraftLoader is used to generate cards for each spacecraft
 
-  const spacecrafts = useLoaderData();
-  console.log(spacecrafts)
-
-  
-
- 
-   return (
-    
+  return (
     <section>
-      <Link to = 'create-ship'>Create one here!</Link>
-        {spacecrafts.map(sc =>
-            <SpacecraftCard key = {sc.id} id = {sc.id} 
-            name = {sc.name} capacity = {sc.capacity} />
-) }
+      <Link to="create-ship">Create one here!</Link>
+      {spacecrafts.map((sc) => (
+        <SpacecraftCard
+          key={sc.id}
+          id={sc.id}
+          name={sc.name}
+          capacity={sc.capacity}
+        />
+      ))}
     </section>
-  )
+  );
 }
 
-export default Spacecrafts
 
 
+//grabs the spacecrafts from the api
 export const spaceCraftLoader = async () => {
  const res = await SpaceTravelApi.getSpacecrafts();
-
- console.log(res.data)
-
  return res.data
 }

@@ -5,11 +5,13 @@ import { createBrowserRouter,
   NavLink, 
   createRoutesFromElements,
   RouterProvider} from "react-router-dom";
-  import MainLayout from "./Layouts/MainLayout";
-  import SpacecraftLayout from "./Layouts/SpacecraftLayout";
+  
+import MainLayout from "./Layouts/MainLayout";
+import SpacecraftLayout from "./Layouts/SpacecraftLayout";
+
+
 import Homepage from "./Pages/Homepage";
 import NotFound from "./Pages/NotFound";
-
 
 import Spacecrafts, {spaceCraftLoader} from "./Pages/Spacecrafts";
 import Spacecraft, { detailLoader } from "./Pages/Spacecraft";
